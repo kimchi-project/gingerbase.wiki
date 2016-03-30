@@ -4,5 +4,5 @@
 - [x] Update selected packages only (pvital)
 
 **UI**
-- [ ] Delete multiples debug reports at once
-- [ ] Update selected packages only
+- [ ] Delete multiples debug reports at once (samhenri)
+- [ ] Update selected packages only (peterpennings)

@@ -4,5 +4,6 @@
 - [x] Update selected packages only (pvital)
 
 **UI**
-- [ ] Delete multiples debug reports at once (samhenri)
+- [x] Delete multiples debug reports at once (samhenri)
+- [x] Responsive design for debug reports and repositories (samhenri)
 - [ ] Update selected packages only (peterpennings)

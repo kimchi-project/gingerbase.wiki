@@ -14,38 +14,38 @@
 =======================
 Please, make sure to test on different browsers and also on mobile ones    
 
-| Item                          | RHEL 7.2 | Fedora 24 | Ubuntu 16.04 | openSUSE 42.1 LEAP |
-| ----------------------------- |:--------:|:---------:|:------------:|:-------------:|
+| Item                          | RHEL 7.2 | Fedora 24 | Ubuntu 16.04 | openSUSE 42.1 LEAP | centOS 7 |
+| ----------------------------- |:--------:|:---------:|:------------:|:-------------:|:------------:|
 |         **Build/Install**         |
-| autogen                       |      |      | OK |           |
-| make                          |      |      | OK |           |
-| make check                    |      |      | OK |           |
-| make rpm / make deb           |      |      | OK |           |
-| rpm / deb install             |      |      | OK |           |
-| rpm / deb uninstall           |      |      | OK |           |
-| autogen from dist tarball     |      |      | OK |           |
-| make from dist tarball        |      |      | OK |           |
-| make check from dist tarball  |      |      | OK |           |
-| make rpm from dist tarball    |      |      | OK |           |
-| service wokd start            |      |      | OK |           |
+| autogen                       |      |      | OK |           |    |
+| make                          |      |      | OK |           |    |
+| make check                    |      |      | OK |           |    |
+| make rpm / make deb           |      |      | OK |           |    |
+| rpm / deb install             |      |      | OK |           |    |
+| rpm / deb uninstall           |      |      | OK |           |    |
+| autogen from dist tarball     |      |      | OK |           |    |
+| make from dist tarball        |      |      | OK |           |    |
+| make check from dist tarball  |      |      | OK |           |    |
+| make rpm from dist tarball    |      |      | OK |           |    |
+| service wokd start            |      |      | OK |           |    |
 |      **Dashboard Tab**       |
-| Reboot / Shutdown     |      |      | OK |           |
-| CPU stats             |      |      | OK |           |
-| Memory stats          |      |      | OK |           |
-| Network IO stats      |      |      | OK |           |
-| Disk IO stats         |      |      | OK |           |
-| Basic information     |      |      | OK |           |
-| Create debug report           |      |      | OK | (disabled) |
-| Rename debug report           |      |      | OK | (disabled) |
-| Delete debug report           |      |      | OK | (disabled) |
-| Download debug report         |      |      | OK | (disabled) |
-| Perform action on multiple debug reports |      |      | OK | (disabled) |
+| Reboot / Shutdown     |      |      | OK |           |    |
+| CPU stats             |      |      | OK |           |    |
+| Memory stats          |      |      | OK |           |    |
+| Network IO stats      |      |      | OK |           |    |
+| Disk IO stats         |      |      | OK |           |    |
+| Basic information     |      |      | OK |           |    |
+| Create debug report           |      |      | OK | (disabled) |    |
+| Rename debug report           |      |      | OK | (disabled) |    |
+| Delete debug report           |      |      | OK | (disabled) |    |
+| Download debug report         |      |      | OK | (disabled) |    |
+| Perform action on multiple debug reports |      |      | OK | (disabled) |     |
 |     **Updates Tab**     |
-| Add new repository            |      |      | OK | (disabled) |
-| Edit repository (all fields)  |      |      | Button disabled (bug?) | (disabled) |
-| Enable/Disable repository     |      |      | Button disabled (bug?) | (disabled) |
-| Delete repository             |      |      | OK | (disabled) |
-| Perform action on multiple repositories |      |      | OK | (disabled) |
-| Update all packages |      |      | OK |       |
-| Update selected packages |      |      | [Issue #108] (https://github.com/kimchi-project/gingerbase/issues/108) |       |
-| Filter packages listed for update |      |      | OK |       |
+| Add new repository            |      |      | OK | (disabled) |    |
+| Edit repository (all fields)  |      |      | Button disabled (bug?) | (disabled) |    |
+| Enable/Disable repository     |      |      | Button disabled (bug?) | (disabled) |    |
+| Delete repository             |      |      | OK | (disabled) |    |
+| Perform action on multiple repositories |      |      | OK | (disabled) |    |
+| Update all packages |      |      | OK |       |    |
+| Update selected packages |      |      | [Issue #108] (https://github.com/kimchi-project/gingerbase/issues/108) |       |    |
+| Filter packages listed for update |      |      | OK |       |    |

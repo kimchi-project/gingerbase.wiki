@@ -23,10 +23,10 @@ Please, make sure to test on different browsers and also on mobile ones
 | make rpm / make deb           |      |      | OK |           | OK |
 | rpm / deb install             |      |      | OK |           | OK |
 | rpm / deb uninstall           |      |      | OK |           | OK |
-| autogen from dist tarball     |      |      | OK |           |    |
-| make from dist tarball        |      |      | OK |           |    |
-| make check from dist tarball  |      |      | OK |           |    |
-| make rpm from dist tarball    |      |      | OK |           |    |
+| autogen from dist tarball     |      |      | OK |           | OK |
+| make from dist tarball        |      |      | OK |           | OK |
+| make check from dist tarball  |      |      | OK |           | [#131](https://github.com/kimchi-project/gingerbase/issues/131) [#132](https://github.com/kimchi-project/gingerbase/issues/132) |
+| make rpm from dist tarball    |      |      | OK |           | OK |
 | service wokd start            |      |      | OK |           | OK |
 |      **Dashboard Tab**       |
 | Reboot / Shutdown     |      |      | OK |           |    |

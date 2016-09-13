@@ -35,11 +35,11 @@ Please, make sure to test on different browsers and also on mobile ones
 | Network IO stats      |      |      | OK |           | OK |
 | Disk IO stats         |      |      | OK |           | OK |
 | Basic information     |      |      | OK |           | OK |
-| Create debug report           |      |      | OK | (disabled) |    |
-| Rename debug report           |      |      | OK | (disabled) |    |
-| Delete debug report           |      |      | OK | (disabled) |    |
-| Download debug report         |      |      | OK | (disabled) |    |
-| Perform action on multiple debug reports |      |      | OK | (disabled) |     |
+| Create debug report           |      |      | OK | (disabled) | OK |
+| Rename debug report           |      |      | OK | (disabled) | OK |
+| Delete debug report           |      |      | OK | (disabled) | OK |
+| Download debug report         |      |      | OK | (disabled) | OK |
+| Perform action on multiple debug reports |      |      | OK | (disabled) | OK |
 |     **Updates Tab**     |
 | Add new repository            |      |      | OK | (disabled) |    |
 | Edit repository (all fields)  |      |      | [Issue #122] (https://github.com/kimchi-project/gingerbase/issues/122) | (disabled) |    |

@@ -29,7 +29,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | make rpm from dist tarball    | OK |[#139](https://github.com/kimchi-project/gingerbase/issues/139)| OK |           | OK |
 | service wokd start            | OK | OK | OK |           | OK |
 |      **Dashboard Tab**       |
-| Reboot / Shutdown     |      | OK | OK |           | [#133](https://github.com/kimchi-project/gingerbase/issues/133) |
+| Reboot / Shutdown     | OK | OK | OK |           | [#133](https://github.com/kimchi-project/gingerbase/issues/133) |
 | CPU stats             | OK | OK | OK |           | OK |
 | Memory stats          | OK | OK | OK |           | OK |
 | Network IO stats      | [#141](https://github.com/kimchi-project/gingerbase/issues/141) | OK | OK |           | OK |

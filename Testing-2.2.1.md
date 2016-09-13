@@ -21,8 +21,8 @@ Please, make sure to test on different browsers and also on mobile ones
 | make                          | OK | OK | OK |           | OK |
 | make check                    | [#132](https://github.com/kimchi-project/gingerbase/issues/132) | [#131](https://github.com/kimchi-project/gingerbase/issues/131) [#132](https://github.com/kimchi-project/gingerbase/issues/132) | OK |           | [#131](https://github.com/kimchi-project/gingerbase/issues/131) [#132](https://github.com/kimchi-project/gingerbase/issues/132) |
 | make rpm / make deb           | OK | OK | OK |           | OK |
-| rpm / deb install             |      | OK | OK |           | OK |
-| rpm / deb uninstall           |      | OK | OK |           | OK |
+| rpm / deb install             | OK | OK | OK |           | OK |
+| rpm / deb uninstall           | OK | OK | OK |           | OK |
 | autogen from dist tarball     | OK | OK | OK |           | OK |
 | make from dist tarball        | OK | OK | OK |           | OK |
 | make check from dist tarball  | [#132](https://github.com/kimchi-project/gingerbase/issues/132) |[#131](https://github.com/kimchi-project/gingerbase/issues/131) [#132](https://github.com/kimchi-project/gingerbase/issues/132)| OK |           | [#131](https://github.com/kimchi-project/gingerbase/issues/131) [#132](https://github.com/kimchi-project/gingerbase/issues/132) |
@@ -42,8 +42,8 @@ Please, make sure to test on different browsers and also on mobile ones
 | Perform action on multiple debug reports | [#140](https://github.com/kimchi-project/gingerbase/issues/140) |[#140](https://github.com/kimchi-project/gingerbase/issues/140)| OK | (disabled) | OK |
 |     **Updates Tab**     |
 | Add new repository            | [#135](https://github.com/kimchi-project/gingerbase/issues/135) [#142](https://github.com/kimchi-project/gingerbase/issues/142) | OK | OK | (disabled) | [#135](https://github.com/kimchi-project/gingerbase/issues/135) |
-| Edit repository (all fields)  | [Issue #122] (https://github.com/kimchi-project/gingerbase/issues/122) | [#122] (https://github.com/kimchi-project/gingerbase/issues/122) | [Issue #122] (https://github.com/kimchi-project/gingerbase/issues/122) | (disabled) | [#122] (https://github.com/kimchi-project/gingerbase/issues/122) |
-| Enable/Disable repository     | [Issue #122] (https://github.com/kimchi-project/gingerbase/issues/122) [Issue #143] (https://github.com/kimchi-project/gingerbase/issues/143) |[#122] (https://github.com/kimchi-project/gingerbase/issues/122)| [Issue #122] (https://github.com/kimchi-project/gingerbase/issues/122) | (disabled) | [#122] (https://github.com/kimchi-project/gingerbase/issues/122) |
+| Edit repository (all fields)  | [#122] (https://github.com/kimchi-project/gingerbase/issues/122) | [#122] (https://github.com/kimchi-project/gingerbase/issues/122) | [Issue #122] (https://github.com/kimchi-project/gingerbase/issues/122) | (disabled) | [#122] (https://github.com/kimchi-project/gingerbase/issues/122) |
+| Enable/Disable repository     | [#122] (https://github.com/kimchi-project/gingerbase/issues/122) [#143] (https://github.com/kimchi-project/gingerbase/issues/143) |[#122] (https://github.com/kimchi-project/gingerbase/issues/122)| [Issue #122] (https://github.com/kimchi-project/gingerbase/issues/122) | (disabled) | [#122] (https://github.com/kimchi-project/gingerbase/issues/122) |
 | Delete repository             | OK | OK | OK | (disabled) | OK |
 | Perform action on multiple repositories | [#134](https://github.com/kimchi-project/gingerbase/issues/134) |[#134](https://github.com/kimchi-project/gingerbase/issues/134) | OK | (disabled) | [#134](https://github.com/kimchi-project/gingerbase/issues/134) |
 | Update all packages |      |      | OK |       | [#137](https://github.com/kimchi-project/gingerbase/issues/137) |

@@ -42,8 +42,8 @@ Please, make sure to test on different browsers and also on mobile ones
 | Perform action on multiple debug reports |      |      | OK | (disabled) |     |
 |     **Updates Tab**     |
 | Add new repository            |      |      | OK | (disabled) |    |
-| Edit repository (all fields)  |      |      | Button disabled (bug?) | (disabled) |    |
-| Enable/Disable repository     |      |      | Button disabled (bug?) | (disabled) |    |
+| Edit repository (all fields)  |      |      | [Issue #122] (https://github.com/kimchi-project/gingerbase/issues/122) | (disabled) |    |
+| Enable/Disable repository     |      |      | [Issue #122] (https://github.com/kimchi-project/gingerbase/issues/122) | (disabled) |    |
 | Delete repository             |      |      | OK | (disabled) |    |
 | Perform action on multiple repositories |      |      | OK | (disabled) |    |
 | Update all packages |      |      | OK |       |    |

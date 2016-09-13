@@ -47,5 +47,5 @@ Please, make sure to test on different browsers and also on mobile ones
 | Delete repository             |      |      | OK | (disabled) | OK |
 | Perform action on multiple repositories |      |      | OK | (disabled) | [#134](https://github.com/kimchi-project/gingerbase/issues/134) |
 | Update all packages |      |      | OK |       | [#137](https://github.com/kimchi-project/gingerbase/issues/137) |
-| Update selected packages |      |      | [Issue #108] (https://github.com/kimchi-project/gingerbase/issues/108) |       |    |
-| Filter packages listed for update |      |      | OK |       |    |
+| Update selected packages |      |      | [Issue #108] (https://github.com/kimchi-project/gingerbase/issues/108) |       | [#138](https://github.com/kimchi-project/gingerbase/issues/138) |
+| Filter packages listed for update |      |      | OK |       | OK |

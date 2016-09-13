@@ -29,12 +29,12 @@ Please, make sure to test on different browsers and also on mobile ones
 | make rpm from dist tarball    | OK |[#139](https://github.com/kimchi-project/gingerbase/issues/139)| OK |           | OK |
 | service wokd start            | OK | OK | OK |           | OK |
 |      **Dashboard Tab**       |
-| Reboot / Shutdown     |      |      | OK |           | [#133](https://github.com/kimchi-project/gingerbase/issues/133) |
-| CPU stats             |      |      | OK |           | OK |
-| Memory stats          |      |      | OK |           | OK |
-| Network IO stats      |      |      | OK |           | OK |
-| Disk IO stats         |      |      | OK |           | OK |
-| Basic information     |      |      | OK |           | OK |
+| Reboot / Shutdown     |      | OK | OK |           | [#133](https://github.com/kimchi-project/gingerbase/issues/133) |
+| CPU stats             |      | OK | OK |           | OK |
+| Memory stats          |      | OK | OK |           | OK |
+| Network IO stats      |      | OK | OK |           | OK |
+| Disk IO stats         |      | OK | OK |           | OK |
+| Basic information     |      | OK | OK |           | OK |
 | Create debug report           |      |      | OK | (disabled) | OK |
 | Rename debug report           |      |      | OK | (disabled) | OK |
 | Delete debug report           |      |      | OK | (disabled) | OK |

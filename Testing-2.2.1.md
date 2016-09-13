@@ -44,7 +44,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Add new repository            |      |      | OK | (disabled) | OK |
 | Edit repository (all fields)  |      |      | [Issue #122] (https://github.com/kimchi-project/gingerbase/issues/122) | (disabled) | [#122] (https://github.com/kimchi-project/gingerbase/issues/122) |
 | Enable/Disable repository     |      |      | [Issue #122] (https://github.com/kimchi-project/gingerbase/issues/122) | (disabled) | [#122] (https://github.com/kimchi-project/gingerbase/issues/122) |
-| Delete repository             |      |      | OK | (disabled) |    |
+| Delete repository             |      |      | OK | (disabled) | OK |
 | Perform action on multiple repositories |      |      | OK | (disabled) | [#134](https://github.com/kimchi-project/gingerbase/issues/134) |
 | Update all packages |      |      | OK |       |    |
 | Update selected packages |      |      | [Issue #108] (https://github.com/kimchi-project/gingerbase/issues/108) |       |    |

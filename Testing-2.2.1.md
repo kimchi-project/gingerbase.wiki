@@ -42,10 +42,10 @@ Please, make sure to test on different browsers and also on mobile ones
 | Perform action on multiple debug reports | [#140](https://github.com/kimchi-project/gingerbase/issues/140) |[#140](https://github.com/kimchi-project/gingerbase/issues/140)| OK | (disabled) | OK |
 |     **Updates Tab**     |
 | Add new repository            | [#135](https://github.com/kimchi-project/gingerbase/issues/135) [#142](https://github.com/kimchi-project/gingerbase/issues/142) |      | OK | (disabled) | [#135](https://github.com/kimchi-project/gingerbase/issues/135) |
-| Edit repository (all fields)  |      |      | [Issue #122] (https://github.com/kimchi-project/gingerbase/issues/122) | (disabled) | [#122] (https://github.com/kimchi-project/gingerbase/issues/122) |
-| Enable/Disable repository     |      |      | [Issue #122] (https://github.com/kimchi-project/gingerbase/issues/122) | (disabled) | [#122] (https://github.com/kimchi-project/gingerbase/issues/122) |
-| Delete repository             |      |      | OK | (disabled) | OK |
-| Perform action on multiple repositories |      |      | OK | (disabled) | [#134](https://github.com/kimchi-project/gingerbase/issues/134) |
+| Edit repository (all fields)  | [Issue #122] (https://github.com/kimchi-project/gingerbase/issues/122) |      | [Issue #122] (https://github.com/kimchi-project/gingerbase/issues/122) | (disabled) | [#122] (https://github.com/kimchi-project/gingerbase/issues/122) |
+| Enable/Disable repository     | [Issue #122] (https://github.com/kimchi-project/gingerbase/issues/122) [Issue #143] (https://github.com/kimchi-project/gingerbase/issues/143) |      | [Issue #122] (https://github.com/kimchi-project/gingerbase/issues/122) | (disabled) | [#122] (https://github.com/kimchi-project/gingerbase/issues/122) |
+| Delete repository             | OK |      | OK | (disabled) | OK |
+| Perform action on multiple repositories | [#134](https://github.com/kimchi-project/gingerbase/issues/134) |      | OK | (disabled) | [#134](https://github.com/kimchi-project/gingerbase/issues/134) |
 | Update all packages |      |      | OK |       | [#137](https://github.com/kimchi-project/gingerbase/issues/137) |
 | Update selected packages |      |      | [Issue #108] (https://github.com/kimchi-project/gingerbase/issues/108) |       | [#138](https://github.com/kimchi-project/gingerbase/issues/138) |
 | Filter packages listed for update |      |      | OK |       | OK |

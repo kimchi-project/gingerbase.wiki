@@ -30,11 +30,11 @@ Please, make sure to test on different browsers and also on mobile ones
 | service wokd start            |      |      | OK |           | OK |
 |      **Dashboard Tab**       |
 | Reboot / Shutdown     |      |      | OK |           |    |
-| CPU stats             |      |      | OK |           |    |
-| Memory stats          |      |      | OK |           |    |
-| Network IO stats      |      |      | OK |           |    |
-| Disk IO stats         |      |      | OK |           |    |
-| Basic information     |      |      | OK |           |    |
+| CPU stats             |      |      | OK |           | OK |
+| Memory stats          |      |      | OK |           | OK |
+| Network IO stats      |      |      | OK |           | OK |
+| Disk IO stats         |      |      | OK |           | OK |
+| Basic information     |      |      | OK |           | OK |
 | Create debug report           |      |      | OK | (disabled) |    |
 | Rename debug report           |      |      | OK | (disabled) |    |
 | Delete debug report           |      |      | OK | (disabled) |    |

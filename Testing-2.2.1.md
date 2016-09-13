@@ -41,7 +41,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Download debug report         |      |      | OK | (disabled) | OK |
 | Perform action on multiple debug reports |      |      | OK | (disabled) | OK |
 |     **Updates Tab**     |
-| Add new repository            |      |      | OK | (disabled) | OK |
+| Add new repository            |      |      | OK | (disabled) | [#135](https://github.com/kimchi-project/gingerbase/issues/135) |
 | Edit repository (all fields)  |      |      | [Issue #122] (https://github.com/kimchi-project/gingerbase/issues/122) | (disabled) | [#122] (https://github.com/kimchi-project/gingerbase/issues/122) |
 | Enable/Disable repository     |      |      | [Issue #122] (https://github.com/kimchi-project/gingerbase/issues/122) | (disabled) | [#122] (https://github.com/kimchi-project/gingerbase/issues/122) |
 | Delete repository             |      |      | OK | (disabled) | OK |

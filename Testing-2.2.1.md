@@ -46,6 +46,6 @@ Please, make sure to test on different browsers and also on mobile ones
 | Enable/Disable repository     | [#122] (https://github.com/kimchi-project/gingerbase/issues/122) [#143] (https://github.com/kimchi-project/gingerbase/issues/143) |[#122] (https://github.com/kimchi-project/gingerbase/issues/122)| [Issue #122] (https://github.com/kimchi-project/gingerbase/issues/122) | (disabled) | [#122] (https://github.com/kimchi-project/gingerbase/issues/122) |
 | Delete repository             | OK | OK | OK | (disabled) | OK |
 | Perform action on multiple repositories | [#134](https://github.com/kimchi-project/gingerbase/issues/134) |[#134](https://github.com/kimchi-project/gingerbase/issues/134) | OK | (disabled) | [#134](https://github.com/kimchi-project/gingerbase/issues/134) |
-| Update all packages |      | OK | OK |       | [#137](https://github.com/kimchi-project/gingerbase/issues/137) |
-| Update selected packages |      | OK | [Issue #108] (https://github.com/kimchi-project/gingerbase/issues/108) |       | [#138](https://github.com/kimchi-project/gingerbase/issues/138) |
-| Filter packages listed for update |      | OK | OK |       | OK |
+| Update all packages | OK | OK | OK |       | [#137](https://github.com/kimchi-project/gingerbase/issues/137) |
+| Update selected packages | OK | OK | [Issue #108] (https://github.com/kimchi-project/gingerbase/issues/108) |       | [#138](https://github.com/kimchi-project/gingerbase/issues/138) |
+| Filter packages listed for update | OK | OK | OK |       | OK |

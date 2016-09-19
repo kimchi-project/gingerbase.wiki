@@ -29,12 +29,12 @@ Please, make sure to test on different browsers and also on mobile ones
 | make rpm from dist tarball    | OK |[#139](https://github.com/kimchi-project/gingerbase/issues/139)| OK | OK | OK |   
 | service wokd start            | OK | OK | OK | OK  | OK |
 |      **Dashboard Tab**       |
-| Reboot / Shutdown     | OK | OK | OK |           | [#133](https://github.com/kimchi-project/gingerbase/issues/133) |
-| CPU stats             | OK | OK | OK |           | OK |
-| Memory stats          | OK | OK | OK |           | OK |
-| Network IO stats      | [#141](https://github.com/kimchi-project/gingerbase/issues/141) | OK | OK |           | OK |
-| Disk IO stats         | [#141](https://github.com/kimchi-project/gingerbase/issues/141) | OK | OK |           | OK |
-| Basic information     | OK | OK | OK |           | OK |
+| Reboot / Shutdown     | OK | OK | OK | OK | [#133](https://github.com/kimchi-project/gingerbase/issues/133) |
+| CPU stats             | OK | OK | OK | OK | OK |
+| Memory stats          | OK | OK | OK | OK | OK |
+| Network IO stats      | [#141](https://github.com/kimchi-project/gingerbase/issues/141) | OK | OK | OK | OK |
+| Disk IO stats         | [#141](https://github.com/kimchi-project/gingerbase/issues/141) | OK | OK | OK | OK |
+| Basic information     | OK | OK | OK | OK  | OK |
 | Create debug report           | OK |  OK  | OK | (disabled) | OK |
 | Rename debug report           | OK |  OK  | OK | (disabled) | OK |
 | Delete debug report           | OK |  OK  | OK | (disabled) | OK |

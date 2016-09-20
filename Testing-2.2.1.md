@@ -19,7 +19,7 @@ Please, make sure to test on different browsers and also on mobile ones
 |         **Build/Install**         |
 | autogen                       | OK | OK | OK | OK | OK |
 | make                          | OK | OK | OK | OK | OK |
-| make check                    | [#132](https://github.com/kimchi-project/gingerbase/issues/132) | [#131](https://github.com/kimchi-project/gingerbase/issues/131) [#132](https://github.com/kimchi-project/gingerbase/issues/132) | OK | OK  | [#131](https://github.com/kimchi-project/gingerbase/issues/131) [#132](https://github.com/kimchi-project/gingerbase/issues/132) |
+| make check                    |    |    | OK | OK | OK |
 | make rpm / make deb           | OK | OK | OK | OK | OK |
 | rpm / deb install             | OK | OK | OK | OK | OK |
 | rpm / deb uninstall           | OK | OK | OK | OK | OK |

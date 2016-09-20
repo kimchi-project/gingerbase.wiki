@@ -25,7 +25,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | rpm / deb uninstall           | OK | OK | OK | OK | OK |
 | autogen from dist tarball     | OK | OK | OK | OK | OK |
 | make from dist tarball        | OK | OK | OK | OK | OK |
-| make check from dist tarball  | [#132](https://github.com/kimchi-project/gingerbase/issues/132) |[#131](https://github.com/kimchi-project/gingerbase/issues/131) [#132](https://github.com/kimchi-project/gingerbase/issues/132)| OK | [#131](https://github.com/kimchi-project/gingerbase/issues/131) | [#131](https://github.com/kimchi-project/gingerbase/issues/131) [#132](https://github.com/kimchi-project/gingerbase/issues/132) |
+| make check from dist tarball  |    |    | OK |    | OK |
 | make rpm from dist tarball    | OK |[#139](https://github.com/kimchi-project/gingerbase/issues/139)| OK | OK | OK |   
 | service wokd start            | OK | OK | OK | OK  | OK |
 |      **Dashboard Tab**       |

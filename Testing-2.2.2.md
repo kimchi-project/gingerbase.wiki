@@ -42,7 +42,7 @@ This table is copied from 2.2.1 . Please, make sure that old issues are solved.
 | Rename debug report           | OK |  OK  | OK | (disabled) | OK |
 | Delete debug report           | OK |  OK  | OK | (disabled) | OK |
 | Download debug report         | OK |  OK  | OK | (disabled) | OK |
-| Perform action on multiple debug reports | [#140](https://github.com/kimchi-project/gingerbase/issues/140) |[#140](https://github.com/kimchi-project/gingerbase/issues/140)| OK | (disabled) | OK |
+| Perform action on multiple debug reports | OK | OK | (disabled) | OK |
 |     **Updates Tab**     |
 | Add new repository            | [#135](https://github.com/kimchi-project/gingerbase/issues/135) [#142](https://github.com/kimchi-project/gingerbase/issues/142) | OK | OK | (disabled) | OK |
 | Edit repository (all fields)  | [#122] (https://github.com/kimchi-project/gingerbase/issues/122) | [#122] (https://github.com/kimchi-project/gingerbase/issues/122) | [Issue #122] (https://github.com/kimchi-project/gingerbase/issues/122) | (disabled) | [#152] (https://github.com/kimchi-project/gingerbase/issues/152)|

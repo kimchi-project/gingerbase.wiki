@@ -22,7 +22,7 @@ This table is copied from 2.2.1 . Please, make sure that old issues are solved.
 |         **Build/Install**         |
 | autogen                       | OK | OK | OK | OK | OK |
 | make                          | OK | OK | OK | OK | OK |
-| make check                    |    |    | OK | OK | OK |
+| make check                    |    | [Issue #154 ](https://github.com/kimchi-project/gingerbase/issues/154) | OK | OK | OK |
 | make rpm / make deb           | OK | OK | OK | OK | OK |
 | rpm / deb install             | OK | OK | OK | OK | OK |
 | rpm / deb uninstall           | OK | OK | OK | OK | OK |

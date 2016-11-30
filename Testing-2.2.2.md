@@ -49,6 +49,6 @@ This table is copied from 2.2.1 . Please, make sure that old issues are solved.
 | Enable/Disable repository     | [#122] (https://github.com/kimchi-project/gingerbase/issues/122) [#143] (https://github.com/kimchi-project/gingerbase/issues/143) |[#122] (https://github.com/kimchi-project/gingerbase/issues/122)| [Issue #122] (https://github.com/kimchi-project/gingerbase/issues/122) | (disabled) | OK |
 | Delete repository             | OK | OK | OK | (disabled) | OK |
 | Perform action on multiple repositories | [#134](https://github.com/kimchi-project/gingerbase/issues/134) |[#134](https://github.com/kimchi-project/gingerbase/issues/134) | OK | (disabled) | [#153](https://github.com/kimchi-project/gingerbase/issues/153) |
-| Update all packages | OK | OK | OK | OK | [#137](https://github.com/kimchi-project/gingerbase/issues/137) |
-| Update selected packages | OK | OK | [Issue #108] (https://github.com/kimchi-project/gingerbase/issues/108) | OK      | [#138](https://github.com/kimchi-project/gingerbase/issues/138) |
+| Update all packages | OK | OK | OK | OK | OK |
+| Update selected packages | OK | OK | [Issue #108] (https://github.com/kimchi-project/gingerbase/issues/108) | OK      | OK |
 | Filter packages listed for update | OK | OK | OK | OK | OK |

@@ -35,8 +35,8 @@ This table is copied from 2.2.1 . Please, make sure that old issues are solved.
 | Reboot / Shutdown     | OK | OK | OK | OK | [#133](https://github.com/kimchi-project/gingerbase/issues/133) |
 | CPU stats             | OK | OK | OK | OK | OK |
 | Memory stats          | OK | OK | OK | OK | OK |
-| Network IO stats      | [#141](https://github.com/kimchi-project/gingerbase/issues/141) | OK | OK | OK | OK |
-| Disk IO stats         | [#141](https://github.com/kimchi-project/gingerbase/issues/141) | OK | OK | OK | OK |
+| Network IO stats      | [#141](https://github.com/kimchi-project/gingerbase/issues/141) | OK | [#141](https://github.com/kimchi-project/gingerbase/issues/141) | OK | OK |
+| Disk IO stats         | [#141](https://github.com/kimchi-project/gingerbase/issues/141) | OK | [#141](https://github.com/kimchi-project/gingerbase/issues/141) | OK | OK |
 | Basic information     | OK | OK | OK | OK  | OK |
 | Create debug report           | OK |  OK  | OK | (disabled) | OK |
 | Rename debug report           | OK |  OK  | OK | (disabled) | OK |

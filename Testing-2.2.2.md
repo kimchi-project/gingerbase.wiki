@@ -44,11 +44,11 @@ This table is copied from 2.2.1 . Please, make sure that old issues are solved.
 | Download debug report         | OK |  OK  | OK | (disabled) | OK |
 | Perform action on multiple debug reports | OK | OK | OK | (disabled) | OK |
 |     **Updates Tab**     |
-| Add new repository            | [#135](https://github.com/kimchi-project/gingerbase/issues/135) [#142](https://github.com/kimchi-project/gingerbase/issues/142) | OK | (disabled) | (disabled) | OK |
-| Edit repository (all fields)  | [#122] (https://github.com/kimchi-project/gingerbase/issues/122) | [#155] (https://github.com/kimchi-project/gingerbase/issues/155) | (disabled) | (disabled) | [#152] (https://github.com/kimchi-project/gingerbase/issues/152)|
-| Enable/Disable repository     | [#122] (https://github.com/kimchi-project/gingerbase/issues/122) [#143] (https://github.com/kimchi-project/gingerbase/issues/143) |[#122] (https://github.com/kimchi-project/gingerbase/issues/122)| (disabled) | (disabled) | OK |
-| Delete repository             | OK | OK | (disabled) | (disabled) | OK |
-| Perform action on multiple repositories | [#134](https://github.com/kimchi-project/gingerbase/issues/134) |[#134](https://github.com/kimchi-project/gingerbase/issues/134) | (disabled) | (disabled) | [#153](https://github.com/kimchi-project/gingerbase/issues/153) |
+| Add new repository            | [#135](https://github.com/kimchi-project/gingerbase/issues/135) [#142](https://github.com/kimchi-project/gingerbase/issues/142) | OK | [#142](https://github.com/kimchi-project/gingerbase/issues/142) | (disabled) | OK |
+| Edit repository (all fields)  | [#122] (https://github.com/kimchi-project/gingerbase/issues/122) | [#155] (https://github.com/kimchi-project/gingerbase/issues/155) | OK | (disabled) | [#152] (https://github.com/kimchi-project/gingerbase/issues/152)|
+| Enable/Disable repository     | [#122] (https://github.com/kimchi-project/gingerbase/issues/122) [#143] (https://github.com/kimchi-project/gingerbase/issues/143) |[#122] (https://github.com/kimchi-project/gingerbase/issues/122)| [#157](https://github.com/kimchi-project/gingerbase/issues/157) | (disabled) | OK |
+| Delete repository             | OK | OK | OK | (disabled) | OK |
+| Perform action on multiple repositories | [#134](https://github.com/kimchi-project/gingerbase/issues/134) |[#134](https://github.com/kimchi-project/gingerbase/issues/134) | [#134](https://github.com/kimchi-project/gingerbase/issues/134) | (disabled) | [#153](https://github.com/kimchi-project/gingerbase/issues/153) |
 | Update all packages | OK | OK | OK | OK | OK |
 | Update selected packages | OK | OK | [#138](https://github.com/kimchi-project/gingerbase/issues/138) | OK | OK |
 | Filter packages listed for update | OK | OK | OK | OK | OK |

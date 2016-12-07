@@ -50,5 +50,5 @@ This table is copied from 2.2.1 . Please, make sure that old issues are solved.
 | Delete repository             | OK | OK | (disabled) | (disabled) | OK |
 | Perform action on multiple repositories | [#134](https://github.com/kimchi-project/gingerbase/issues/134) |[#134](https://github.com/kimchi-project/gingerbase/issues/134) | (disabled) | (disabled) | [#153](https://github.com/kimchi-project/gingerbase/issues/153) |
 | Update all packages | OK | OK | OK | OK | OK |
-| Update selected packages | OK | OK | OK | OK | OK |
+| Update selected packages | OK | OK | [#138](https://github.com/kimchi-project/gingerbase/issues/138) | OK | OK |
 | Filter packages listed for update | OK | OK | OK | OK | OK |

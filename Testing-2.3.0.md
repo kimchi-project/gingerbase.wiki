@@ -9,9 +9,9 @@ Please, make sure to test on different browsers and also on mobile ones
 | make                           | | | | OK |
 | make check                     | | | | [#158](https://github.com/kimchi-project/gingerbase/issues/158) |
 | sudo make check                | | | | [#158](https://github.com/kimchi-project/gingerbase/issues/158) |
-| make rpm / make deb            | | | | |
-| rpm / deb install              | | | | |
-| rpm / deb uninstall            | | | | |
+| make rpm / make deb            | | | | OK |
+| rpm / deb install              | | | | OK |
+| rpm / deb uninstall            | | | | OK |
 | autogen from dist tarball     | | | | |
 | make from dist tarball        | | | | |
 | make check from dist tarball  | | | | |

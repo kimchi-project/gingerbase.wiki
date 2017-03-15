@@ -7,7 +7,8 @@ Please, make sure to test on different browsers and also on mobile ones
 |         **Build/Install**         |
 | autogen                       | | | | OK |
 | make                           | | | | OK |
-| make check                     | | | | |
+| make check                     | | | | [#158](https://github.com/kimchi-project/gingerbase/issues/158) |
+| sudo make check                | | | | [#158](https://github.com/kimchi-project/gingerbase/issues/158) |
 | make rpm / make deb            | | | | |
 | rpm / deb install              | | | | |
 | rpm / deb uninstall            | | | | |

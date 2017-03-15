@@ -5,8 +5,8 @@ Please, make sure to test on different browsers and also on mobile ones
 | Item                          | Fedora 25 | Ubuntu 16.10 | openSUSE 42.2 LEAP | CentOS 7 |
 | ----------------------------- |:---------:|:------------:|:-------------:|:------------:|
 |         **Build/Install**         |
-| autogen                       | | | | |
-| make                           | | | | |
+| autogen                       | | | | OK |
+| make                           | | | | OK |
 | make check                     | | | | |
 | make rpm / make deb            | | | | |
 | rpm / deb install              | | | | |

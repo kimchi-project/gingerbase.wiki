@@ -15,7 +15,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | autogen from dist tarball     | | | | OK |
 | make from dist tarball        | | | | OK |
 | make check from dist tarball  | | | |[#151](https://github.com/kimchi-project/gingerbase/issues/151) |
-| make rpm from dist tarball    | | | | |
+| make rpm from dist tarball    | | | | OK |
 |      **Dashboard Tab**       |
 | Reboot / Shutdown     | | | | |
 | CPU stats             | | | | |

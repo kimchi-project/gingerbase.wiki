@@ -17,17 +17,17 @@ Please, make sure to test on different browsers and also on mobile ones
 | make check from dist tarball  | | | |[#151](https://github.com/kimchi-project/gingerbase/issues/151) |
 | make rpm from dist tarball    | | | OK | OK |
 |      **Dashboard Tab**       |
-| Reboot / Shutdown     | | | | |
+| Reboot / Shutdown     | | | OK | |
 | CPU stats             | | | OK | |
 | Memory stats          | | | OK | |
 | Network IO stats      | | | OK | |
 | Disk IO stats         | | | OK | |
 | Basic information     | | | OK | |
-| Create debug report   | | | | |
-| Rename debug report   | | | | |
-| Delete debug report   | | | | |
-| Download debug report | | | | |
-| Perform action on multiple debug reports | | | | |
+| Create debug report   | | | N/A | |
+| Rename debug report   | | | N/A | |
+| Delete debug report   | | | N/A | |
+| Download debug report | | | N/A | |
+| Perform action on multiple debug reports | | | N/A | |
 |     **Updates Tab**     |
 | Add new repository      | | | | |
 | Edit repository (all fields)  | | | | |

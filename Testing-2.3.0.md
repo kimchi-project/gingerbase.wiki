@@ -7,8 +7,8 @@ Please, make sure to test on different browsers and also on mobile ones
 |         **Build/Install**         |
 | autogen                       | OK | | OK | OK |
 | make                           | OK | | OK | OK |
-| make check                     | [#162](https://github.com/kimchi-project/gingerbase/issues/162) | | #160  | [#158](https://github.com/kimchi-project/gingerbase/issues/158) |
-| sudo make check                | [#158](https://github.com/kimchi-project/gingerbase/issues/158) | | #159 | [#158](https://github.com/kimchi-project/gingerbase/issues/158) |
+| make check                     | [#162](https://github.com/kimchi-project/gingerbase/issues/162) | | [#160](https://github.com/kimchi-project/gingerbase/issues/160)  | [#158](https://github.com/kimchi-project/gingerbase/issues/158) |
+| sudo make check                | [#158](https://github.com/kimchi-project/gingerbase/issues/158) | | [#159](https://github.com/kimchi-project/gingerbase/issues/159) | [#158](https://github.com/kimchi-project/gingerbase/issues/158) |
 | make rpm / make deb            | OK | OK | OK | OK |
 | rpm / deb install              | OK | OK | OK | OK |
 | rpm / deb uninstall            | OK | OK | OK | OK |
@@ -29,11 +29,11 @@ Please, make sure to test on different browsers and also on mobile ones
 | Download debug report | | OK | N/A | OK |
 | Perform action on multiple debug reports | | OK | N/A | OK |
 |     **Updates Tab**     |
-| Add new repository      | | | #161 | |
-| Edit repository (all fields)  | | | #161 | |
-| Enable/Disable repository     | | | #161 | |
-| Delete repository             | | | #161 | |
-| Perform action on multiple repositories | | | #161 | |
+| Add new repository      | | | [#161](https://github.com/kimchi-project/gingerbase/issues/161) | |
+| Edit repository (all fields)  | | | [#161](https://github.com/kimchi-project/gingerbase/issues/161) | |
+| Enable/Disable repository     | | | [#161](https://github.com/kimchi-project/gingerbase/issues/161) | |
+| Delete repository             | | | [#161](https://github.com/kimchi-project/gingerbase/issues/161) | |
+| Perform action on multiple repositories | | | [#161](https://github.com/kimchi-project/gingerbase/issues/161) | |
 | Update all packages | | | OK | |
-| Update selected packages | | | #161 | |
+| Update selected packages | | | [#161](https://github.com/kimchi-project/gingerbase/issues/161) | |
 | Filter packages listed for update | | | OK | |

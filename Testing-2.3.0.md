@@ -5,9 +5,9 @@ Please, make sure to test on different browsers and also on mobile ones
 | Item                          | Fedora 25 | Ubuntu 16.10 | openSUSE 42.2 LEAP | CentOS 7 |
 | ----------------------------- |:---------:|:------------:|:-------------:|:------------:|
 |         **Build/Install**         |
-| autogen                       | | | OK | OK |
-| make                           | | | OK | OK |
-| make check                     | | | #160  | [#158](https://github.com/kimchi-project/gingerbase/issues/158) |
+| autogen                       | OK | | OK | OK |
+| make                           | OK | | OK | OK |
+| make check                     | [#162](https://github.com/kimchi-project/gingerbase/issues/162) | | #160  | [#158](https://github.com/kimchi-project/gingerbase/issues/158) |
 | sudo make check                | | | #159 | [#158](https://github.com/kimchi-project/gingerbase/issues/158) |
 | make rpm / make deb            | | | OK | OK |
 | rpm / deb install              | | | OK | OK |

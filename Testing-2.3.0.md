@@ -29,11 +29,11 @@ Please, make sure to test on different browsers and also on mobile ones
 | Download debug report | | | N/A | |
 | Perform action on multiple debug reports | | | N/A | |
 |     **Updates Tab**     |
-| Add new repository      | | | | |
-| Edit repository (all fields)  | | | | |
-| Enable/Disable repository     | | | | |
-| Delete repository             | | | | |
-| Perform action on multiple repositories | | | | |
-| Update all packages | | | | |
-| Update selected packages | | | | |
-| Filter packages listed for update | | | | |
+| Add new repository      | | | #161 | |
+| Edit repository (all fields)  | | | #161 | |
+| Enable/Disable repository     | | | #161 | |
+| Delete repository             | | | #161 | |
+| Perform action on multiple repositories | | | #161 | |
+| Update all packages | | | OK | |
+| Update selected packages | | | #161 | |
+| Filter packages listed for update | | | OK | |

@@ -17,7 +17,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | make check from dist tarball  | | | |[#151](https://github.com/kimchi-project/gingerbase/issues/151) |
 | make rpm from dist tarball    | | | OK | OK |
 |      **Dashboard Tab**       |
-| Reboot / Shutdown     | | | OK | |
+| Reboot / Shutdown     | | | OK | OK |
 | CPU stats             | | | OK | |
 | Memory stats          | | | OK | |
 | Network IO stats      | | | OK | |

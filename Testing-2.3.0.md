@@ -18,11 +18,11 @@ Please, make sure to test on different browsers and also on mobile ones
 | make rpm from dist tarball    | | | OK | OK |
 |      **Dashboard Tab**       |
 | Reboot / Shutdown     | | | OK | OK |
-| CPU stats             | | | OK | |
-| Memory stats          | | | OK | |
-| Network IO stats      | | | OK | |
-| Disk IO stats         | | | OK | |
-| Basic information     | | | OK | |
+| CPU stats             | | | OK | OK |
+| Memory stats          | | | OK | OK |
+| Network IO stats      | | | OK | OK |
+| Disk IO stats         | | | OK | OK |
+| Basic information     | | | OK | OK |
 | Create debug report   | | | N/A | |
 | Rename debug report   | | | N/A | |
 | Delete debug report   | | | N/A | |

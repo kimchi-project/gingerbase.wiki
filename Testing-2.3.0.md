@@ -5,24 +5,24 @@ Please, make sure to test on different browsers and also on mobile ones
 | Item                          | Fedora 25 | Ubuntu 16.10 | openSUSE 42.2 LEAP | CentOS 7 |
 | ----------------------------- |:---------:|:------------:|:-------------:|:------------:|
 |         **Build/Install**         |
-| autogen                       | | | | OK |
-| make                           | | | | OK |
-| make check                     | | | | [#158](https://github.com/kimchi-project/gingerbase/issues/158) |
-| sudo make check                | | | | [#158](https://github.com/kimchi-project/gingerbase/issues/158) |
-| make rpm / make deb            | | | | OK |
-| rpm / deb install              | | | | OK |
-| rpm / deb uninstall            | | | | OK |
-| autogen from dist tarball     | | | | OK |
-| make from dist tarball        | | | | OK |
+| autogen                       | | | OK | OK |
+| make                           | | | OK | OK |
+| make check                     | | | #160  | [#158](https://github.com/kimchi-project/gingerbase/issues/158) |
+| sudo make check                | | | #159 | [#158](https://github.com/kimchi-project/gingerbase/issues/158) |
+| make rpm / make deb            | | | OK | OK |
+| rpm / deb install              | | | OK | OK |
+| rpm / deb uninstall            | | | OK | OK |
+| autogen from dist tarball     | | | OK | OK |
+| make from dist tarball        | | | OK | OK |
 | make check from dist tarball  | | | |[#151](https://github.com/kimchi-project/gingerbase/issues/151) |
-| make rpm from dist tarball    | | | | OK |
+| make rpm from dist tarball    | | | OK | OK |
 |      **Dashboard Tab**       |
 | Reboot / Shutdown     | | | | |
-| CPU stats             | | | | |
-| Memory stats          | | | | |
-| Network IO stats      | | | | |
-| Disk IO stats         | | | | |
-| Basic information     | | | | |
+| CPU stats             | | | OK | |
+| Memory stats          | | | OK | |
+| Network IO stats      | | | OK | |
+| Disk IO stats         | | | OK | |
+| Basic information     | | | OK | |
 | Create debug report   | | | | |
 | Rename debug report   | | | | |
 | Delete debug report   | | | | |

@@ -23,7 +23,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Network IO stats      | | OK | OK | OK |
 | Disk IO stats         | | OK | OK | OK |
 | Basic information     | | OK | OK | OK |
-| Create debug report   | | OK | N/A | |
+| Create debug report   | | OK | N/A | [#164](https://github.com/kimchi-project/gingerbase/issues/164) |
 | Rename debug report   | | OK | N/A | |
 | Delete debug report   | | OK | N/A | |
 | Download debug report | | OK | N/A | |

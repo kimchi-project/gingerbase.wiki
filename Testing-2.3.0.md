@@ -8,7 +8,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | autogen                       | OK | | OK | OK |
 | make                           | OK | | OK | OK |
 | make check                     | [#162](https://github.com/kimchi-project/gingerbase/issues/162) | | [#160](https://github.com/kimchi-project/gingerbase/issues/160)  | [#158](https://github.com/kimchi-project/gingerbase/issues/158) |
-| sudo make check                | [#158](https://github.com/kimchi-project/gingerbase/issues/158) | | [#159](https://github.com/kimchi-project/gingerbase/issues/159) | [#158](https://github.com/kimchi-project/gingerbase/issues/158) |
+| sudo make check                | [#158](https://github.com/kimchi-project/gingerbase/issues/158) | OK | [#159](https://github.com/kimchi-project/gingerbase/issues/159) | [#158](https://github.com/kimchi-project/gingerbase/issues/158) |
 | make rpm / make deb            | OK | OK | OK | OK |
 | rpm / deb install              | OK | OK | OK | OK |
 | rpm / deb uninstall            | OK | OK | OK | OK |
@@ -31,7 +31,7 @@ Please, make sure to test on different browsers and also on mobile ones
 |     **Updates Tab**     |
 | Add new repository      | | OK | [#161](https://github.com/kimchi-project/gingerbase/issues/161) | OK |
 | Edit repository (all fields)  | | [#165](https://github.com/kimchi-project/gingerbase/issues/165) | [#161](https://github.com/kimchi-project/gingerbase/issues/161) | OK |
-| Enable/Disable repository     | | [#165](https://github.com/kimchi-project/gingerbase/issues/165) | [#161](https://github.com/kimchi-project/gingerbase/issues/161) | OK |
+| Enable/Disable repository     | | [#166](https://github.com/kimchi-project/gingerbase/issues/166) | [#161](https://github.com/kimchi-project/gingerbase/issues/161) | OK |
 | Delete repository             | | OK | [#161](https://github.com/kimchi-project/gingerbase/issues/161) | OK |
 | Perform action on multiple repositories | | OK | [#161](https://github.com/kimchi-project/gingerbase/issues/161) | OK |
 | Update all packages | | OK | OK | OK |

@@ -8,10 +8,10 @@ Please, make sure to test on different browsers and also on mobile ones
 | autogen                       | OK | | OK | OK |
 | make                           | OK | | OK | OK |
 | make check                     | [#162](https://github.com/kimchi-project/gingerbase/issues/162) | | #160  | [#158](https://github.com/kimchi-project/gingerbase/issues/158) |
-| sudo make check                | | | #159 | [#158](https://github.com/kimchi-project/gingerbase/issues/158) |
-| make rpm / make deb            | | | OK | OK |
-| rpm / deb install              | | | OK | OK |
-| rpm / deb uninstall            | | | OK | OK |
+| sudo make check                | [#158](https://github.com/kimchi-project/gingerbase/issues/158) | | #159 | [#158](https://github.com/kimchi-project/gingerbase/issues/158) |
+| make rpm / make deb            | OK | | OK | OK |
+| rpm / deb install              | OK | | OK | OK |
+| rpm / deb uninstall            | OK | | OK | OK |
 | autogen from dist tarball     | | | OK | OK |
 | make from dist tarball        | | | OK | OK |
 | make check from dist tarball  | | | |[#151](https://github.com/kimchi-project/gingerbase/issues/151) |

@@ -24,10 +24,10 @@ Please, make sure to test on different browsers and also on mobile ones
 | Disk IO stats         | | OK | OK | OK |
 | Basic information     | | OK | OK | OK |
 | Create debug report   | | OK | N/A | [#164](https://github.com/kimchi-project/gingerbase/issues/164) |
-| Rename debug report   | | OK | N/A | |
-| Delete debug report   | | OK | N/A | |
-| Download debug report | | OK | N/A | |
-| Perform action on multiple debug reports | | OK | N/A | |
+| Rename debug report   | | OK | N/A | OK |
+| Delete debug report   | | OK | N/A | OK |
+| Download debug report | | OK | N/A | OK |
+| Perform action on multiple debug reports | | OK | N/A | OK |
 |     **Updates Tab**     |
 | Add new repository      | | | #161 | |
 | Edit repository (all fields)  | | | #161 | |

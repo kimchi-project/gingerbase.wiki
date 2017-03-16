@@ -9,25 +9,25 @@ Please, make sure to test on different browsers and also on mobile ones
 | make                           | OK | | OK | OK |
 | make check                     | [#162](https://github.com/kimchi-project/gingerbase/issues/162) | | #160  | [#158](https://github.com/kimchi-project/gingerbase/issues/158) |
 | sudo make check                | [#158](https://github.com/kimchi-project/gingerbase/issues/158) | | #159 | [#158](https://github.com/kimchi-project/gingerbase/issues/158) |
-| make rpm / make deb            | OK | | OK | OK |
-| rpm / deb install              | OK | | OK | OK |
-| rpm / deb uninstall            | OK | | OK | OK |
+| make rpm / make deb            | OK | OK | OK | OK |
+| rpm / deb install              | OK | OK | OK | OK |
+| rpm / deb uninstall            | OK | OK | OK | OK |
 | autogen from dist tarball     | | | OK | OK |
 | make from dist tarball        | | | OK | OK |
 | make check from dist tarball  | | | |[#151](https://github.com/kimchi-project/gingerbase/issues/151) |
 | make rpm from dist tarball    | | | OK | OK |
 |      **Dashboard Tab**       |
-| Reboot / Shutdown     | | | OK | OK |
-| CPU stats             | | | OK | OK |
-| Memory stats          | | | OK | OK |
-| Network IO stats      | | | OK | OK |
-| Disk IO stats         | | | OK | OK |
-| Basic information     | | | OK | OK |
-| Create debug report   | | | N/A | |
-| Rename debug report   | | | N/A | |
-| Delete debug report   | | | N/A | |
-| Download debug report | | | N/A | |
-| Perform action on multiple debug reports | | | N/A | |
+| Reboot / Shutdown     | | OK | OK | OK |
+| CPU stats             | | OK | OK | OK |
+| Memory stats          | | OK | OK | OK |
+| Network IO stats      | | OK | OK | OK |
+| Disk IO stats         | | OK | OK | OK |
+| Basic information     | | OK | OK | OK |
+| Create debug report   | | OK | N/A | |
+| Rename debug report   | | OK | N/A | |
+| Delete debug report   | | OK | N/A | |
+| Download debug report | | OK | N/A | |
+| Perform action on multiple debug reports | | OK | N/A | |
 |     **Updates Tab**     |
 | Add new repository      | | | #161 | |
 | Edit repository (all fields)  | | | #161 | |

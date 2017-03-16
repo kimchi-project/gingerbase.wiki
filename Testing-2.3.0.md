@@ -12,10 +12,10 @@ Please, make sure to test on different browsers and also on mobile ones
 | make rpm / make deb            | OK | OK | OK | OK |
 | rpm / deb install              | OK | OK | OK | OK |
 | rpm / deb uninstall            | OK | OK | OK | OK |
-| autogen from dist tarball     | | | OK | OK |
-| make from dist tarball        | | | OK | OK |
-| make check from dist tarball  | | | |[#151](https://github.com/kimchi-project/gingerbase/issues/151) |
-| make rpm from dist tarball    | | | OK | OK |
+| autogen from dist tarball     | OK | | OK | OK |
+| make from dist tarball        | OK | | OK | OK |
+| make check from dist tarball  | [#163](https://github.com/kimchi-project/gingerbase/issues/163) | | |[#151](https://github.com/kimchi-project/gingerbase/issues/151) |
+| make rpm from dist tarball    | OK | | OK | OK |
 |      **Dashboard Tab**       |
 | Reboot / Shutdown     | | OK | OK | OK |
 | CPU stats             | | OK | OK | OK |

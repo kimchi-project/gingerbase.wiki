@@ -17,16 +17,16 @@ Please, make sure to test on different browsers and also on mobile ones
 | make check from dist tarball  | [#163](https://github.com/kimchi-project/gingerbase/issues/163) | OK | |[#151](https://github.com/kimchi-project/gingerbase/issues/151) |
 | make rpm / deb from dist tarball    | OK | OK | OK | OK |
 |      **Dashboard Tab**       |
-| Reboot / Shutdown     | | OK | OK | OK |
-| CPU stats             | | OK | OK | OK |
-| Memory stats          | | OK | OK | OK |
-| Network IO stats      | | OK | OK | OK |
-| Disk IO stats         | | OK | OK | OK |
-| Basic information     | | OK | OK | OK |
-| Create debug report   | | OK | N/A | [#164](https://github.com/kimchi-project/gingerbase/issues/164) |
-| Rename debug report   | | OK | N/A | OK |
-| Delete debug report   | | OK | N/A | OK |
-| Download debug report | | OK | N/A | OK |
+| Reboot / Shutdown     | OK | OK | OK | OK |
+| CPU stats             | OK | OK | OK | OK |
+| Memory stats          | OK | OK | OK | OK |
+| Network IO stats      | OK | OK | OK | OK |
+| Disk IO stats         | OK | OK | OK | OK |
+| Basic information     | OK | OK | OK | OK |
+| Create debug report   | OK | OK | N/A | [#164](https://github.com/kimchi-project/gingerbase/issues/164) |
+| Rename debug report   | OK | OK | N/A | OK |
+| Delete debug report   | OK | OK | N/A | OK |
+| Download debug report | OK | OK | N/A | OK |
 | Perform action on multiple debug reports | | OK | N/A | OK |
 |     **Updates Tab**     |
 | Add new repository      | | OK | [#161](https://github.com/kimchi-project/gingerbase/issues/161) | OK |

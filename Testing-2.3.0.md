@@ -29,11 +29,11 @@ Please, make sure to test on different browsers and also on mobile ones
 | Download debug report | OK | OK | N/A | OK |
 | Perform action on multiple debug reports | OK | OK | N/A | OK |
 |     **Updates Tab**     |
-| Add new repository      | | OK | [#161](https://github.com/kimchi-project/gingerbase/issues/161) | OK |
-| Edit repository (all fields)  | | [#165](https://github.com/kimchi-project/gingerbase/issues/165) | [#161](https://github.com/kimchi-project/gingerbase/issues/161) | OK |
-| Enable/Disable repository     | | [#166](https://github.com/kimchi-project/gingerbase/issues/166) | [#161](https://github.com/kimchi-project/gingerbase/issues/161) | OK |
-| Delete repository             | | OK | [#161](https://github.com/kimchi-project/gingerbase/issues/161) | OK |
-| Perform action on multiple repositories | | OK | [#161](https://github.com/kimchi-project/gingerbase/issues/161) | OK |
-| Update all packages | | OK | OK | OK |
-| Update selected packages | | [#161](https://github.com/kimchi-project/gingerbase/issues/161) | [#161](https://github.com/kimchi-project/gingerbase/issues/161) |[#138](https://github.com/kimchi-project/gingerbase/issues/138)|
-| Filter packages listed for update | | OK | OK | OK |
+| Add new repository      | OK | OK | [#161](https://github.com/kimchi-project/gingerbase/issues/161) | OK |
+| Edit repository (all fields)  | OK | [#165](https://github.com/kimchi-project/gingerbase/issues/165) | [#161](https://github.com/kimchi-project/gingerbase/issues/161) | OK |
+| Enable/Disable repository     | OK | [#166](https://github.com/kimchi-project/gingerbase/issues/166) | [#161](https://github.com/kimchi-project/gingerbase/issues/161) | OK |
+| Delete repository             | OK | OK | [#161](https://github.com/kimchi-project/gingerbase/issues/161) | OK |
+| Perform action on multiple repositories | OK | OK | [#161](https://github.com/kimchi-project/gingerbase/issues/161) | OK |
+| Update all packages | OK | OK | OK | OK |
+| Update selected packages | OK | [#161](https://github.com/kimchi-project/gingerbase/issues/161) | [#161](https://github.com/kimchi-project/gingerbase/issues/161) |[#138](https://github.com/kimchi-project/gingerbase/issues/138)|
+| Filter packages listed for update | OK | OK | OK | OK |

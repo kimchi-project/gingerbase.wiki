@@ -27,7 +27,7 @@ Please, make sure to test on different browsers and also on mobile ones
 | Rename debug report   | OK | OK | N/A | OK |
 | Delete debug report   | OK | OK | N/A | OK |
 | Download debug report | OK | OK | N/A | OK |
-| Perform action on multiple debug reports | | OK | N/A | OK |
+| Perform action on multiple debug reports | OK | OK | N/A | OK |
 |     **Updates Tab**     |
 | Add new repository      | | OK | [#161](https://github.com/kimchi-project/gingerbase/issues/161) | OK |
 | Edit repository (all fields)  | | [#165](https://github.com/kimchi-project/gingerbase/issues/165) | [#161](https://github.com/kimchi-project/gingerbase/issues/161) | OK |
